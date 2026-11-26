@@ -18,3 +18,8 @@
 - `row-reverse`: Items are placed opposite to the text direction.
 - `column`: Items are placed top to bottom.
 - `column-reverse`: Items are placed bottom to top.
+
+### flex-wrap:
+- `nowrap`: Every item is fit to a single line.
+- `wrap`: Items wrap around to additional lines.
+- `wrap-reverse`: Items wrap around to additional lines in reverse.
