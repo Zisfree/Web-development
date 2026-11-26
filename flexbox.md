@@ -23,3 +23,15 @@
 - `nowrap`: Every item is fit to a single line.
 - `wrap`: Items wrap around to additional lines.
 - `wrap-reverse`: Items wrap around to additional lines in reverse.
+
+### flex-flow:
+- Mixes flex-direction and flex-wrap. example;
+- `row wrap` or `column wrap`.
+
+### align-content:
+- `flex-start`: Lines are packed at the top of the container.
+- `flex-end`: Lines are packed at the bottom of the container.
+- `center`: Lines are packed at the vertical center of the container.
+- `space-between`: Lines display with equal spacing between them.
+- `space-around`: Lines display with equal spacing around them.
+- `stretch`: Lines are stretched to fit the container.
